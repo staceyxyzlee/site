@@ -1,10 +1,11 @@
-var slideIndex = [1, 1, 1, 1, 1];
-var slideId = ["apple", "collin", "seatbelts", "romantic", "siphonophore"]
+var slideIndex = [1, 1, 1, 1, 1, 1];
+var slideId = ["apple", "collin", "seatbelts", "romantic", "siphonophore", "spotify26"]
 showSlides(0, 0);
 showSlides(0, 1);
 showSlides(0, 2);
 showSlides(0, 3);
 showSlides(0, 4);
+showSlides(0, 5);
 
 
 function showSlides(n, no) {
